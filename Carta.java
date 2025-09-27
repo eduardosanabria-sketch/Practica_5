@@ -32,4 +32,6 @@ public class Carta {
             return valor + " de " + figura;
         }
     }
+
+    
 }
